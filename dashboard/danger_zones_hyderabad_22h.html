@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5b38a6f467c403dd323047cdf2099eeb {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    <div style="position:fixed;top:10px;left:50%;transform:translateX(-50%);background:#1e2130;color:#e8e8e8;padding:8px 18px;border-radius:8px;font-family:sans-serif;font-size:14px;border:1px solid #2d3147;z-index:1000;">SafeCity AI · Hyderabad · Night (22:00)</div>
+    
+            <div class="folium-map" id="map_5b38a6f467c403dd323047cdf2099eeb" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5b38a6f467c403dd323047cdf2099eeb = L.map(
+                "map_5b38a6f467c403dd323047cdf2099eeb",
+                {
+                    center: [17.385, 78.4867],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 12,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0cb0ac8a47b047f1e52b74d3a9d85614 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 20, "maxZoom": 20, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abcd", "tms": false}
+            );
+        
+    
+            tile_layer_0cb0ac8a47b047f1e52b74d3a9d85614.addTo(map_5b38a6f467c403dd323047cdf2099eeb);
+        
+    
+            var heat_map_e39e5812940b6bd814aa96b0078c26ff = L.heatLayer(
+                [[17.3929, 78.494, 13.5], [17.4062, 78.4691, 11.25], [17.3616, 78.4747, 9.0], [17.44, 78.3489, 8.25], [17.3476, 78.5494, 9.75], [17.3762, 78.4749, 2.4], [17.4933, 78.3774, 5.25], [17.33, 78.55, 10.5], [17.45, 78.41, 6.0], [17.38, 78.51, 6.75], [17.42, 78.47, 1.7999999999999998], [17.36, 78.44, 9.0]],
+                {"blur": 25, "gradient": {"0.2": "#639922", "0.5": "#EF9F27", "0.8": "#D85A30", "1.0": "#E24B4A"}, "maxZoom": 14, "minOpacity": 0.3, "radius": 40}
+            );
+        
+    
+            heat_map_e39e5812940b6bd814aa96b0078c26ff.addTo(map_5b38a6f467c403dd323047cdf2099eeb);
+        
+    
+            var circle_marker_a7ce7f213a6c1863a37761fabb416d8f = L.circleMarker(
+                [17.3929, 78.494],
+                {"bubblingMouseEvents": true, "color": "#E24B4A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E24B4A", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 1}
+            ).addTo(map_5b38a6f467c403dd323047cdf2099eeb);
+        
+    
+            circle_marker_a7ce7f213a6c1863a37761fabb416d8f.bindTooltip(
+                `<div>
+                     HIGH risk — weight 13.5
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_58f11fbf57d27f96ae0f41a90d3f01de = L.circleMarker(
+                [17.4062, 78.4691],
+                {"bubblingMouseEvents": true, "color": "#E24B4A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E24B4A", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 1}
+            ).addTo(map_5b38a6f467c403dd323047cdf2099eeb);
+        
+    
+            circle_marker_58f11fbf57d27f96ae0f41a90d3f01de.bindTooltip(
+                `<div>
+                     HIGH risk — weight 11.25
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_79d397694cf5d5b1c41ed4e1a1ded189 = L.circleMarker(
+                [17.3616, 78.4747],
+                {"bubblingMouseEvents": true, "color": "#E24B4A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E24B4A", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 1}
+            ).addTo(map_5b38a6f467c403dd323047cdf2099eeb);
+        
+    
+            circle_marker_79d397694cf5d5b1c41ed4e1a1ded189.bindTooltip(
+                `<div>
+                     HIGH risk — weight 9.0
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a7d7d220a662f294e2d56529d0d49972 = L.circleMarker(
+                [17.3476, 78.5494],
+                {"bubblingMouseEvents": true, "color": "#E24B4A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E24B4A", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 1}
+            ).addTo(map_5b38a6f467c403dd323047cdf2099eeb);
+        
+    
+            circle_marker_a7d7d220a662f294e2d56529d0d49972.bindTooltip(
+                `<div>
+                     HIGH risk — weight 9.75
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_3832e018fa9004b32f74a952d1d23b4d = L.circleMarker(
+                [17.33, 78.55],
+                {"bubblingMouseEvents": true, "color": "#E24B4A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E24B4A", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 1}
+            ).addTo(map_5b38a6f467c403dd323047cdf2099eeb);
+        
+    
+            circle_marker_3832e018fa9004b32f74a952d1d23b4d.bindTooltip(
+                `<div>
+                     HIGH risk — weight 10.5
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_820580c23c3071adf6de5f83c33186b3 = L.circleMarker(
+                [17.36, 78.44],
+                {"bubblingMouseEvents": true, "color": "#E24B4A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#E24B4A", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 1}
+            ).addTo(map_5b38a6f467c403dd323047cdf2099eeb);
+        
+    
+            circle_marker_820580c23c3071adf6de5f83c33186b3.bindTooltip(
+                `<div>
+                     HIGH risk — weight 9.0
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>

@@ -1,0 +1,11 @@
+declare
+	empno cse22.eno%type;
+	Name cse22.ename%type;
+	sal cse22.salary%type;
+	job cse22.designation%type;
+begin
+select eno,ename,salary,designation into empno, Name, sal, job from cse22 where eno = &empno;;
+if sal<1500 then
+	Update cse22 set salary = salary + 100 where eno = empno;
+end if;
+select eno, ename, salary, designation into empno, Name, sal, job from cse22 where eno = empno;

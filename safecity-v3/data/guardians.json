@@ -1,0 +1,9 @@
+{
+  "user_001": [
+    {"name":"Priya's Mom","phone":"+91-98765-43210","email":"mom@example.com","relation":"mother"},
+    {"name":"Priya's Friend Ananya","phone":"+91-91234-56789","email":"ananya@example.com","relation":"friend"}
+  ],
+  "user_002": [
+    {"name":"Emergency Contact","phone":"+91-90000-11111","email":"contact@example.com","relation":"sibling"}
+  ]
+}

@@ -1,0 +1,7 @@
+[
+  {"name":"Yashoda Hospital","lat":17.4468,"lon":78.3725,"phone":"+91-40-4567-8910","email":"emergency@yashoda.com"},
+  {"name":"Apollo Hospital","lat":17.4239,"lon":78.4509,"phone":"+91-40-2360-7777","email":"emergency@apollo.com"},
+  {"name":"KIMS Hospital","lat":17.4933,"lon":78.3774,"phone":"+91-40-4488-5000","email":"emergency@kims.com"},
+  {"name":"Care Hospital","lat":17.3686,"lon":78.5026,"phone":"+91-40-3041-8888","email":"emergency@carehospitals.com"},
+  {"name":"Hyderabad General Hospital","lat":17.3762,"lon":78.4749,"phone":"+91-40-2461-0001","email":"emergency@hgh.gov.in"}
+]

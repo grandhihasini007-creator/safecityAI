@@ -1,0 +1,98 @@
+[
+  {
+    "lat": 17.3929,
+    "lon": 78.494,
+    "weight": 13.5,
+    "level": "HIGH",
+    "color": "#E24B4A",
+    "hour": 22
+  },
+  {
+    "lat": 17.4062,
+    "lon": 78.4691,
+    "weight": 11.25,
+    "level": "HIGH",
+    "color": "#E24B4A",
+    "hour": 22
+  },
+  {
+    "lat": 17.3616,
+    "lon": 78.4747,
+    "weight": 9.0,
+    "level": "HIGH",
+    "color": "#E24B4A",
+    "hour": 22
+  },
+  {
+    "lat": 17.44,
+    "lon": 78.3489,
+    "weight": 8.25,
+    "level": "MEDIUM",
+    "color": "#EF9F27",
+    "hour": 22
+  },
+  {
+    "lat": 17.3476,
+    "lon": 78.5494,
+    "weight": 9.75,
+    "level": "HIGH",
+    "color": "#E24B4A",
+    "hour": 22
+  },
+  {
+    "lat": 17.3762,
+    "lon": 78.4749,
+    "weight": 2.4,
+    "level": "LOW",
+    "color": "#639922",
+    "hour": 22
+  },
+  {
+    "lat": 17.4933,
+    "lon": 78.3774,
+    "weight": 5.25,
+    "level": "MEDIUM",
+    "color": "#EF9F27",
+    "hour": 22
+  },
+  {
+    "lat": 17.33,
+    "lon": 78.55,
+    "weight": 10.5,
+    "level": "HIGH",
+    "color": "#E24B4A",
+    "hour": 22
+  },
+  {
+    "lat": 17.45,
+    "lon": 78.41,
+    "weight": 6.0,
+    "level": "MEDIUM",
+    "color": "#EF9F27",
+    "hour": 22
+  },
+  {
+    "lat": 17.38,
+    "lon": 78.51,
+    "weight": 6.75,
+    "level": "MEDIUM",
+    "color": "#EF9F27",
+    "hour": 22
+  },
+  {
+    "lat": 17.42,
+    "lon": 78.47,
+    "weight": 1.8,
+    "level": "LOW",
+    "color": "#639922",
+    "hour": 22
+  },
+  {
+    "lat": 17.36,
+    "lon": 78.44,
+    "weight": 9.0,
+    "level": "HIGH",
+    "color": "#E24B4A",
+    "hour": 22
+  }
+]
